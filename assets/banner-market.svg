@@ -17,7 +17,7 @@
   <text x="70" y="112" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" letter-spacing="3" fill="#1A7F37">HELLO, I'M</text>
   <text x="68" y="172" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="60" font-weight="700" fill="#1F2328">Anthony Lamini</text>
   <text x="70" y="214" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" fill="#59636E">M.A. Economics · Old Dominion University</text>
-  <text x="70" y="256" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" fill="#0969DA">Financial Intermediation · International Finance · Real Estate · Asset Pricing</text>
+  <text x="70" y="256" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" fill="#0969DA">Finance</text>
 
   <!-- right: simulated market -->
   <g stroke="#D8DEE4" stroke-width="1" stroke-dasharray="3 5"><line x1="700" x2="1150" y1="52.0" y2="52.0"/><line x1="700" x2="1150" y1="92.5" y2="92.5"/><line x1="700" x2="1150" y1="133.0" y2="133.0"/><line x1="700" x2="1150" y1="173.5" y2="173.5"/><line x1="700" x2="1150" y1="214.0" y2="214.0"/></g>
